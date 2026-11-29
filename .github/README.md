@@ -1,1 +1,1 @@
-GitHub Actions workflow for Android CI
+GitHub Actions workflows for this project
