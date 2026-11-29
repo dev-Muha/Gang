@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tap Game</string>
+    <string name="tap_button_text">Tap!</string>
+</resources>
